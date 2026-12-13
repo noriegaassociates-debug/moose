@@ -8,7 +8,7 @@
 # (see apptainer/moose-dev.def)
 #
 beautifulsoup4
-black==26.5.1
+black==26.10.1
 clang-format==19.1.7
 coverage==7.13.2
 deepdiff
